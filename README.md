@@ -38,6 +38,9 @@ The basic setup only needs Markdown output. The advanced setup sends a daily HTM
 daily-econ-literature-radar/
 ├── README.md
 ├── config.example.json
+├── example-output/
+│   ├── sample-digest.md
+│   └── sample-email.html
 ├── .gitignore
 └── daily-econ-literature-radar/
     ├── SKILL.md
@@ -118,6 +121,8 @@ Author names and aliases to prioritize:
 Email is optional. Set `email.enabled` to `true` only after configuring SMTP credentials.
 
 ## Outputs
+
+Example outputs are included in [`example-output/sample-digest.md`](example-output/sample-digest.md) and [`example-output/sample-email.html`](example-output/sample-email.html). They use synthetic paper metadata while preserving the same structure and email styling as real runs.
 
 ### Fetch JSON
 
