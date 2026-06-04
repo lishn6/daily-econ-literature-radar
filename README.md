@@ -40,7 +40,8 @@ daily-econ-literature-radar/
 ├── config.example.json
 ├── example-output/
 │   ├── sample-digest.md
-│   └── sample-email.html
+│   ├── sample-email.html
+│   └── sample-email-preview.png
 ├── .gitignore
 └── daily-econ-literature-radar/
     ├── SKILL.md
@@ -122,7 +123,9 @@ Email is optional. Set `email.enabled` to `true` only after configuring SMTP cre
 
 ## Outputs
 
-Example outputs are included in [`example-output/sample-digest.md`](example-output/sample-digest.md) and [`example-output/sample-email.html`](example-output/sample-email.html). They use synthetic paper metadata while preserving the same structure and email styling as real runs.
+Example outputs are included in [`example-output/sample-digest.md`](example-output/sample-digest.md), [`example-output/sample-email.html`](example-output/sample-email.html), and [`example-output/sample-email-preview.png`](example-output/sample-email-preview.png). They use synthetic paper metadata while preserving the same structure and email styling as real runs.
+
+![Rendered HTML email preview](example-output/sample-email-preview.png)
 
 ### Fetch JSON
 
