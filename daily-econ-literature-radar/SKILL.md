@@ -49,15 +49,15 @@ python3 daily-econ-literature-radar/scripts/render_digest.py PATH_TO_FETCH_JSON 
 python3 daily-econ-literature-radar/scripts/economics_literature_radar.py mark-success --config daily-econ-literature-radar.config.json --data PATH_TO_FETCH_JSON
 ```
 
-## Email Workflow
+## Fixed-Time Daily Email Workflow
 
-If email is enabled and configured, run the full pipeline:
+If email is enabled and configured, run the full pipeline from a scheduler such as Codex automation, cron, macOS LaunchAgent, or Windows Task Scheduler:
 
 ```bash
 python3 daily-econ-literature-radar/scripts/run_daily_radar.py --config daily-econ-literature-radar.config.json
 ```
 
-This fetches, renders, sends an HTML email with Markdown fallback, and marks success only after email sending succeeds.
+This fetches, renders, sends an HTML email with Markdown fallback, and marks success only after email sending succeeds. The script performs one run; fixed-time daily delivery comes from the scheduler invoking it at the configured time.
 
 Keep app passwords and SMTP secrets in environment variables or ignored secret files. Never print, quote, summarize, or commit secrets.
 
