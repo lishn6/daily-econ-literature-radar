@@ -1,0 +1,3 @@
+display_name: Daily Literature Radar
+short_description: Track economics papers and generate Markdown or email digests.
+default_prompt: Set up an economics literature radar for my research interests.

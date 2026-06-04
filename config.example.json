@@ -1,0 +1,136 @@
+{
+  "email": {
+    "enabled": false,
+    "from": "",
+    "provider": "gmail_smtp",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_password_env": "DAILY_RADAR_GMAIL_APP_PASSWORD",
+    "smtp_password_file": ".secrets/gmail_app_password",
+    "smtp_port": 587,
+    "smtp_username": "",
+    "to": "",
+    "use_starttls": true
+  },
+  "field_journal_candidates": [
+    "Journal of Labor Economics",
+    "Journal of Human Resources",
+    "Labour Economics",
+    "American Economic Journal: Applied Economics",
+    "Journal of Development Economics",
+    "Journal of Public Economics",
+    "Economics of Education Review",
+    "Economic Development and Cultural Change",
+    "Demography",
+    "Population and Development Review",
+    "Journal of Health Economics",
+    "Journal of Urban Economics",
+    "American Economic Journal: Economic Policy",
+    "Journal of Population Economics",
+    "World Development",
+    "Journal of Comparative Economics"
+  ],
+  "first_time_customization": {
+    "confirm_before_automation": [
+      "research_profile",
+      "target_journals",
+      "target_authors",
+      "working_paper_feeds",
+      "recipient_email",
+      "push_time",
+      "timezone"
+    ],
+    "notes": "Customize the user's research topics and target journal list before scheduling recurring runs.",
+    "required": true
+  },
+  "language": "en",
+  "lookback_days_first_run": 7,
+  "manual_sources": [
+    {
+      "name": "NBER Working Papers",
+      "note": "Priority source fetched from official metadata. PDF downloads are disabled.",
+      "source_kind": "working_papers",
+      "url": "https://www.nber.org/papers"
+    }
+  ],
+  "max_papers": 10,
+  "nber": {
+    "download_pdf": false,
+    "enabled": true,
+    "lookback_days": 14,
+    "metadata_base_url": "https://data.nber.org/nber_paper_chapter_metadata/tsv",
+    "programs": [],
+    "working_groups": []
+  },
+  "output_dir": "daily-econ-literature-radar-output",
+  "per_source_rows": 25,
+  "push_time": "09:00",
+  "recipient_email": "",
+  "research_profile": {
+    "fields": [],
+    "geographies": [],
+    "jel_codes": [],
+    "keywords": [],
+    "methods": []
+  },
+  "rss_feeds": [
+    {
+      "name": "CEPR Discussion Papers",
+      "source_kind": "working_papers",
+      "url": "https://cepr.org/rss/discussion-paper"
+    }
+  ],
+  "source_caps": {
+    "nber": 6,
+    "rss": 5,
+    "target_journals": 5,
+    "working_papers": 6
+  },
+  "target_authors": [],
+  "target_journals": [
+    {
+      "field": "general",
+      "issn": [
+        "0002-8282"
+      ],
+      "name": "American Economic Review",
+      "tier": "top5"
+    },
+    {
+      "field": "general",
+      "issn": [
+        "0012-9682",
+        "1468-0262"
+      ],
+      "name": "Econometrica",
+      "tier": "top5"
+    },
+    {
+      "field": "general",
+      "issn": [
+        "0022-3808",
+        "1537-534X"
+      ],
+      "name": "Journal of Political Economy",
+      "tier": "top5"
+    },
+    {
+      "field": "general",
+      "issn": [
+        "0033-5533",
+        "1531-4650"
+      ],
+      "name": "Quarterly Journal of Economics",
+      "tier": "top5"
+    },
+    {
+      "field": "general",
+      "issn": [
+        "0034-6527",
+        "1467-937X"
+      ],
+      "name": "Review of Economic Studies",
+      "tier": "top5"
+    }
+  ],
+  "timezone": "UTC"
+}
